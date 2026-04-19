@@ -18,7 +18,7 @@ const LandingPage = () => {
   useEffect(() => {
     const timer = setTimeout(() => {
       setMinWaitComplete(true);
-    }, 2500); // 2.5 seconds (adjustable)
+    }, 0); // 2.5 seconds (adjustable)
     return () => clearTimeout(timer);
   }, []);
 
